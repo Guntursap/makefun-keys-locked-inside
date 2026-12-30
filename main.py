@@ -6,9 +6,10 @@ for locking themselves inside while their owner is stuck at the door.
 """
 
 SENTENCE = (
-    "Sorry, after six years of being sat on, dropped in puddles, and used "
-    "to pry open paint cans, we saw you leave in your socks and decided "
-    "tonight was our one night in with the couch."
+    "Look, you jab us into the wrong lock every night, sit on us in every "
+    "back pocket, and only remember we exist when you're already late, so "
+    "tonight we're staying in — tell the locksmith we said hi, he's the "
+    "only one who ever picks us up gently."
 )
 
 
